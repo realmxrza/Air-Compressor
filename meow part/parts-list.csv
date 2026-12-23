@@ -1,0 +1,37 @@
+﻿File,Part,Qty,Material,Make or buy
+01_crankcase.SLDPRT,Crankcase,1,Cast iron,Make
+02_front_bearing_housing.SLDPRT,Front bearing housing,1,Cast iron,Make
+03_crank_bearing_6005.SLDPRT,Crank bearing 6005 (25 x 47 x 12),2,Bearing steel,Buy
+04_shaft_oil_seal_25x45x8.SLDPRT,Shaft oil seal (25 x 45 x 8),1,NBR rubber,Buy
+05_rear_bearing_cover.SLDPRT,Rear bearing cover (inferred),1,Cast iron,Make
+06_crankshaft.SLDPRT,Crankshaft (inferred),1,4140 steel,Make
+07_connecting_rod.SLDPRT,Connecting rod,1,A356-T6 (7075-T6 advised),Make
+08_rod_cap.SLDPRT,Rod cap (inferred),1,A356-T6 (7075-T6 advised),Make
+09_piston.SLDPRT,Piston,1,A356-T6,Make
+10_wrist_pin.SLDPRT,Piston pin,1,4140 steel,Make
+11_pin_circlip.SLDPRT,Circlip for 16 mm bore,2,Spring steel,Buy
+12_compression_ring.SLDPRT,Compression ring 65 mm,2,Cast iron,Buy
+13_oil_ring.SLDPRT,Oil ring 65 mm,1,Cast iron,Buy
+14_cylinder.SLDPRT,Cylinder,1,Cast iron,Make
+15_lower_valve_plate.SLDPRT,Lower valve plate,1,Cast iron,Make
+16_valve_reed.SLDPRT,Valve reed (inferred),3,Spring steel,Buy
+17_upper_valve_plate.SLDPRT,Upper valve plate,1,Cast iron,Make
+18_plate_screw_M4x10.SLDPRT,Countersunk screw M4 x 10,2,Steel 8.8,Buy
+19_cylinder_head.SLDPRT,Cylinder head,1,A356-T6,Make
+20_flywheel.SLDPRT,Flywheel pulley,1,Cast iron,Make
+21_flywheel_key_5x8x20.SLDPRT,Flywheel key 5 x 8 x 20,1,1045 steel,Buy
+22_flywheel_washer.SLDPRT,Flywheel washer,1,1018 steel,Make
+23_air_filter_base.SLDPRT,Air filter base,1,ABS (6061-T6 advised),Make
+24_air_filter_element.SLDPRT,Air filter element 69 x 35 x 46,1,Filter paper,Buy
+25_air_filter_cover.SLDPRT,Air filter cover,1,ABS,Make
+26_air_filter_stud_M6.SLDPRT,Stud M6 x 57,1,Steel 8.8,Buy
+27_air_filter_nut_M6.SLDPRT,Nut M6,1,Steel 8.8,Buy
+28_outlet_elbow.SLDPRT,Outlet elbow G1/2 to M20 x 1.5,1,Brass,Buy
+29_air_hose.SLDPRT,Outlet hose (heat- and pressure-rated type advised),1,Rubber as modelled,Buy
+30_head_screw_M8x60.SLDPRT,Socket screw M8 x 60,4,Steel 8.8,Buy
+31_hex_bolt_M8x25.SLDPRT,Hex bolt M8 x 25,1,Steel 8.8,Buy
+32_hex_bolt_M8x20.SLDPRT,Hex bolt M8 x 20,4,Steel 8.8,Buy
+33_hex_bolt_M6x16.SLDPRT,Hex bolt M6 x 16,3,Steel 8.8,Buy
+34_hex_bolt_M8x40.SLDPRT,Hex bolt M8 x 40,2,Steel 8.8,Buy
+35_cylinder_base_stud_M8x32.SLDPRT,Cylinder base stud M8 x 32 (inferred),4,Steel 8.8,Buy
+36_cylinder_base_nut_M8.SLDPRT,"Cylinder base nut M8, ISO 4032 (inferred)",4,Steel 8.8,Buy
